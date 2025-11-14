@@ -1,0 +1,257 @@
+[
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/MurmurHash3.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/MurmurHash3.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/arraylist.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/arraylist.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/asprintf.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/asprintf.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/bitvector.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/bitvector.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/hashing.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/hashing.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/htable.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/htable.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/int2str.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/int2str.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/ios.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/ios.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/libsupportinit.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/libsupportinit.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/operators.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/operators.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/ptrhash.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/ptrhash.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/rle.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/rle.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/strptime.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/strptime.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/strtod.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/strtod.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/test/rletest.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/test/rletest.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/timefuncs.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/timefuncs.c"
+    ]
+  },
+  {
+    "directory": "/mnt/c/NIRS2",
+    "file": "/mnt/c/NIRS2/julia_tests/utf8.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-D_GNU_SOURCE",
+      "-O0",
+      "-I/mnt/c/NIRS2/julia_tests",
+      "-DJL_DLLEXPORT=",
+      "-DJL_NOTSAFEPOINT=",
+      "-fsyntax-only",
+      "/mnt/c/NIRS2/julia_tests/utf8.c"
+    ]
+  }
+]

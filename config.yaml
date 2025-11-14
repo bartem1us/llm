@@ -1,0 +1,11 @@
+analyzers:
+  - name: cppcheck
+    cmd: "python3 run_cppcheck.py {src} {out} --subdir test_cases --cppcheck cppcheck --includes '/usr/include;/mnt/c/NIRS2/test_cases' --std c11"
+    type: json
+    output: "{out}/cppcheck_findings.json"
+    parser: json
+
+llm:
+  provider: hf_local        # локальная HuggingFace модель
+  model: mistralai/Mistral-8B-Instruct-v0.2   # имя модели из HF
+  max_tokens: 512
